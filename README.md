@@ -73,7 +73,7 @@ email-design/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/email-design.git
+git clone https://github.com/Rimy14/email-design.git
 cd email-design
 ```
 

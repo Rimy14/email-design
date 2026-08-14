@@ -1,14 +1,7 @@
 # 📧 Visual Email Template Builder & Sender
 
-A full-stack, no-code visual email template builder and sender. Design, save, and send custom HTML emails — without writing a single line of code.
+A full-stack, no-code visual email template builder and sender. Design, save, and send custom HTML emails.
 
-<p align="center">
-  <img src="docs/screenshots/saved-templates.png" alt="Saved Templates Dashboard" width="90%" />
-</p>
-
-<p align="center">
-  <img src="docs/screenshots/template-selector.png" alt="Template Selector" width="90%" />
-</p>
 
 ---
 
